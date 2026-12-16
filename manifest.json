@@ -2,24 +2,30 @@
   "id": "/Payment-tracker/",
   "name": "Payment Tracker - Ghi Nợ",
   "short_name": "Ghi Nợ",
-  "description": "Ứng dụng quản lý ghi nợ và thanh toán cá nhân",
+  "description": "Quản lý ghi nợ và thanh toán cá nhân",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "background_color": "#FFFFFF",
+  "theme_color": "#F8BBD0",
   "lang": "vi",
+  "dir": "ltr",
+  "categories": ["finance", "productivity"],
+  "prefer_related_applications": false,
+  "related_applications": [],
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
