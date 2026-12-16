@@ -66,12 +66,6 @@
  ::-webkit-scrollbar{width:4px}::-webkit-scrollbar-thumb{background:var(--pink);border-radius:4px} 
  </style> 
 </head> 
-<script>
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js')
-    .catch(console.error);
-}
-</script>
 <body> 
 <div class="header"> 
  <div class="header-title">📋 Ghi Nợ</div> 
@@ -403,6 +397,12 @@ function savePayment(name){
 function delPayment(pid){if(confirm('Xóa?')){D.debtPayments=D.debtPayments.filter(p=>p.id!==pid);save();render()}} 
 
 render(); 
-</script> 
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js')
+    .catch(console.error);
+}
+</script>
 </body> 
 </html> 
