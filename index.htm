@@ -400,8 +400,14 @@ render();
 </script>
 <script>
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js')
-    .catch(console.error);
+  navigator.serviceWorker
+    .register('/Payment-tracker/sw.js')
+    .then(reg => {
+      alert('Service Worker OK');
+    })
+    .catch(err => {
+      alert('Lỗi: ' + err.message);
+    });
 }
 </script>
 </body> 
