@@ -400,15 +400,20 @@ render();
 </script>
 <script>
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker
-    .register('/Payment-tracker/sw.js')
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register(
+      '/Payment-tracker/sw.js',
+      { scope: '/Payment-tracker/' }
+    )
     .then(reg => {
-      alert('Service Worker OK');
+      console.log('Service Worker registered', reg);
     })
     .catch(err => {
-      alert('Lỗi: ' + err.message);
+      console.error('Service Worker error', err);
     });
+  });
 }
 </script>
-</body> 
-</html> 
+</body>
+</html>
+
